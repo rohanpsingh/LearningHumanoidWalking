@@ -3,7 +3,7 @@ name: eval
 description: Evaluate a trained checkpoint with visualization
 disable-model-invocation: true
 allowed-tools: Bash, Read, Glob
-argument-hint: [path-or-logdir]
+argument-hint: "[path-or-logdir]"
 ---
 
 # /eval — Evaluate a Trained Checkpoint

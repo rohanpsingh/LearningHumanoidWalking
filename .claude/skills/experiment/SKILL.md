@@ -3,7 +3,7 @@ name: experiment
 description: Plan and run a series of training experiments, then compare results
 disable-model-invocation: true
 allowed-tools: Bash, Read, Glob, Grep
-argument-hint: [experiment description]
+argument-hint: "[experiment description]"
 ---
 
 # /experiment — Run and Compare Training Experiments

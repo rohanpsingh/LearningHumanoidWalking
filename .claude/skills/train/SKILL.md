@@ -3,7 +3,7 @@ name: train
 description: Launch a training run for a robot environment using PPO
 disable-model-invocation: true
 allowed-tools: Bash, Read, Glob
-argument-hint: [env-name] [hyperparams...]
+argument-hint: "[env-name] [hyperparams...]"
 ---
 
 # /train — Launch a PPO Training Run
