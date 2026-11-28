@@ -69,8 +69,10 @@ Note: Setting `RAY_ADDRESS=` ensures Ray starts a new local cluster instead of c
 #### **To play:**
 
 ```
-$ uv run run_experiment.py eval --logdir <path_to_actor_pt>
+$ uv run run_experiment.py eval --path <path_to_actor_pt>
 ```
+
+Or pass `--logdir <path_to_logdir>` to evaluate the latest run under a log directory.
 
 Or, we could write a rollout script specific to each environment.
 

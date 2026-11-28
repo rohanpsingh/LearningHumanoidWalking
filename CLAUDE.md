@@ -22,7 +22,9 @@ python run_experiment.py train --logdir <path_to_exp_dir> --num_procs <num_cpu_p
 
 ### Evaluation
 ```bash
-python run_experiment.py eval --logdir <path_to_actor_pt>
+python run_experiment.py eval --path <path_to_actor_pt>
+# Or evaluate the latest run in a log directory:
+python run_experiment.py eval --logdir <path_to_logdir>
 ```
 
 ### Environment Names
