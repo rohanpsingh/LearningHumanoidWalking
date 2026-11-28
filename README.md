@@ -41,8 +41,10 @@ LearningHumanoidWalking/
 ## Requirements:
 - Python version: >= 3.10
 - [uv](https://docs.astral.sh/uv/) package manager
+- Git submodules for robot XML descriptions in `models/` (cloned over SSH; ensure GitHub SSH access is configured)
 
 ```bash
+$ git submodule update --init --recursive
 $ uv sync
 ```
 
